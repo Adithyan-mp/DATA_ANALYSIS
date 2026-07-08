@@ -1,0 +1,136 @@
+EDA REPORT OBSERVATIONS
+
+1. Market Sentiment Distribution
+
+-   The dataset is heavily dominated by Fear sentiment, accounting for
+    the majority of trading activity.
+-   Greed represents the second largest category, while Extreme Greed
+    and Neutral contribute only a small proportion of trades.
+-   This imbalance should be considered when interpreting later
+    analyses, as aggregate metrics may be influenced by the
+    significantly larger number of Fear trades.
+
+2. Total Closed PnL by Sentiment
+
+-   Traders generated the highest cumulative profit during Fear,
+    followed by Greed.
+-   Neutral and Extreme Greed contributed only a small fraction of total
+    profits.
+-   Since Fear also contains the largest number of trades, higher
+    cumulative profit is partly explained by increased trading activity
+    rather than superior profitability alone.
+
+3. Average Profit per Trade
+
+-   Greed produced the highest average profit per trade despite having
+    fewer trades than Fear.
+-   Fear achieved moderate average profitability.
+-   Neutral and Extreme Greed recorded substantially lower average
+    returns.
+
+4. Profit Distribution
+
+-   Most trades across all sentiment categories are concentrated around
+    small profits or losses.
+-   Fear exhibits the widest distribution of Closed PnL, including both
+    the highest positive and largest negative outliers.
+-   Fear markets appear to provide greater opportunities but also higher
+    risk.
+
+5. Number of Trades by Sentiment
+
+-   Trading activity is overwhelmingly concentrated during Fear.
+-   Greed contains substantially fewer trades.
+-   Neutral and Extreme Greed account for only a small portion of the
+    dataset.
+
+6. Buy vs Sell by Sentiment
+
+-   Buy and Sell trades remain relatively balanced across all sentiment
+    categories.
+-   Sell trades slightly exceed Buy trades in both Fear and Greed.
+-   No strong directional bias is observed.
+
+7. Top 10 Most Traded Coins
+
+-   HYPE is the most actively traded cryptocurrency.
+-   @107 and BTC follow at significantly lower volumes.
+-   Trading activity is concentrated among a small number of assets.
+
+8. Average Profit by Coin
+
+-   @109 records the highest average Closed PnL.
+-   AVAX and ENA also rank among the top-performing assets.
+-   Frequently traded assets are not necessarily the most profitable.
+
+9. Top Profitable Traders
+
+-   A small number of traders account for a significant share of total
+    profits.
+-   The leading trader substantially outperforms the remaining accounts.
+
+10. Largest Losing Traders
+
+-   Most low-performing traders incurred moderate cumulative losses.
+-   One account experienced considerably larger losses than the rest.
+
+11. Average Profit by Coin and Sentiment
+
+-   Profitability varies across both cryptocurrencies and market
+    sentiment.
+-   Most combinations are profitable, while only a few produce
+    significant losses.
+-   Asset selection plays an important role alongside market sentiment.
+
+12. Daily Average Profit
+
+-   Average daily profitability remains relatively stable for most of
+    the period.
+-   A noticeable increase occurs near the end of the timeline, primarily
+    during Greed.
+
+13. Monthly Average Profit
+
+-   Monthly profitability fluctuates across the observed months.
+-   Greed shows the strongest monthly increase in average Closed PnL.
+
+14. Trading Direction
+
+-   Position opening and closing operations dominate the dataset.
+-   Trading volume is considerably higher during Fear than other
+    sentiments.
+
+15. Total Fees Paid
+
+-   Traders paid the highest cumulative transaction fees during Fear.
+-   Fee expenditure closely follows overall trading activity.
+
+16. Execution Price Distribution
+
+-   Execution prices vary considerably across all sentiment categories.
+-   Fear contains the widest execution price range.
+-   Most trades remain concentrated in lower execution price ranges.
+
+17. Winning Trade Percentage
+
+-   Extreme Greed records the highest winning trade percentage.
+-   Greed also performs relatively well.
+-   Neutral has the lowest winning percentage.
+
+18. Best Performing Coin Under Each Sentiment
+
+-   Different market sentiments favor different cryptocurrencies.
+-   ZRO performs best during Greed, while DOGE, KSHIP, and ETHFI lead in
+    other sentiment categories.
+-   Optimal asset selection changes with prevailing market sentiment.
+
+Final Conclusion
+
+The analysis indicates a clear relationship between market sentiment and
+trader behavior. Fear dominates trading activity and contributes the
+highest cumulative profit because of its larger trade volume. However,
+Greed delivers the highest average profit per trade, suggesting better
+trade efficiency during bullish conditions. Profitability also depends
+strongly on asset selection and individual trader performance,
+indicating that sentiment should be considered together with other
+market factors when evaluating trading strategies.
